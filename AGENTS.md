@@ -11,6 +11,7 @@ This repository is source code for DelegateKit, a toolkit for building maintaine
 
 ## Implementation
 
+- Before revisiting a significant architecture choice, read the relevant [architecture rationale record](architecture-rationale/README.md). Use the index's format to add a numbered record after a consequential change lands.
 - Prefer the existing TypeScript packages, schemas, tool contracts, and capability modules over new abstractions.
 - Keep tool and API contracts explicit, schema-backed, and typed. Validate external input at boundaries.
 - Fail fast when required state, config, credentials, identity, or data is missing. Do not hide failures behind fake values, silent fallbacks, or unrelated defaults.
